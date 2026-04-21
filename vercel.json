@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/api/chat","destination":"/api/chat"},{"source":"/api/prices","destination":"/api/prices"},{"source":"/api/weather","destination":"/api/weather"},{"source":"/api/news","destination":"/api/news"},{"source":"/api/image","destination":"/api/image"},{"source":"/(.*)" ,"destination":"/index.html"}]}
